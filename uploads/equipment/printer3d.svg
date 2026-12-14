@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eef2ff"/><stop offset="100%" stop-color="#c7d2fe"/></linearGradient></defs>
+  <rect width="400" height="280" fill="url(#bg)"/>
+  <rect x="105" y="45" width="190" height="190" rx="16" fill="#1e293b"/>
+  <rect x="122" y="62" width="156" height="145" rx="8" fill="#f8fafc"/>
+  <rect x="122" y="92" width="156" height="10" fill="#6366f1"/>
+  <rect x="184" y="84" width="32" height="34" rx="4" fill="#0f172a"/>
+  <polygon points="195,118 205,118 200,130" fill="#f59e0b"/>
+  <rect x="140" y="180" width="120" height="14" rx="3" fill="#475569"/>
+  <polygon points="175,180 225,180 212,145 188,145" fill="#4f46e5" opacity="0.85"/>
+  <rect x="130" y="214" width="55" height="12" rx="3" fill="#38bdf8"/>
+</svg>
